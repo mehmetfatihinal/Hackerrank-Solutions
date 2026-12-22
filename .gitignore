@@ -1,0 +1,8 @@
+# Compiled binaries
+*.out
+*.exe
+*.o
+*.obj
+a.out
+*.dSYM/
+.DS_Store
