@@ -1,12 +1,12 @@
 # Hackerrank-Solutions
 
-C++ ile yazılmış HackerRank algoritma ve problem çözümleri.
+HackerRank algorithm and data structures problem solutions written in C++.
 
-## İçerik
+## Contents
 
-Toplam 40 dosya (`ACMICPCTeam.cpp`, `CatsAndMouse.cpp`, `MagicSquare.cpp`, `SalesbyMatch.cpp`, `climbingLeaderboard.cpp`, `countingValleys.cpp`, `electronicsShop.cpp`, `pickingNumbers.cpp`, `timeInWords.cpp` ve `challengeDay1–6.cpp` dahil).
+40 solution files in total (including `ACMICPCTeam.cpp`, `CatsAndMouse.cpp`, `MagicSquare.cpp`, `SalesbyMatch.cpp`, `climbingLeaderboard.cpp`, `countingValleys.cpp`, `electronicsShop.cpp`, `pickingNumbers.cpp`, `timeInWords.cpp`, and `challengeDay1–6.cpp`).
 
-## Derleme
+## Compilation
 
 ```bash
 g++ -std=c++17 MagicSquare.cpp -o magic && ./magic
